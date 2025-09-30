@@ -7,7 +7,7 @@ import org.apache.logging.log4j.Logger;
 import java.util.Map;
 
 public class Main {
-    private static final Logger logger = LogManager.getLogger(Main.java);
+    private static final Logger logger = LogManager.getLogger(Main.class);
 
     public static void main(String[] args) {
         logger.info("Starting AWS Secrets Manager Multi-Region retrieval");
